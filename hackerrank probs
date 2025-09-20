@@ -1,0 +1,28 @@
+// Array introduction
+
+#include <cmath>
+#include <cstdio>
+#include <vector>
+#include <iostream>
+#include <algorithm>
+using namespace std;
+
+
+int main() {
+    /* Enter your code here. Read input from STDIN. Print output to STDOUT */   
+    // first line input n
+    int n;
+    cin >> n;
+
+    // next line contains N space-separated integers
+    int num_arr[n];
+    for (int x = 0; x < n; x++) {
+        cin >> num_arr[x];
+    }
+        // print the n integers of the array in the reverse order, on a single line
+    for (int x = n-1; x >= 0; x--) {
+        cout << num_arr[x] << " ";
+    }
+    
+    return 0;
+}
